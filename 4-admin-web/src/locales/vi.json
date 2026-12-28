@@ -1,0 +1,114 @@
+{
+  "login": {
+    "title": "Đăng nhập",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "submit": "Đăng nhập",
+    "loading": "Đang xử lý...",
+    "success": "Đăng nhập thành công.",
+    "otp": "Yêu cầu xác thực OTP.",
+    "error": "Sai tài khoản hoặc mật khẩu.",
+    "disconnect": "Mất kết nối Server."
+  },
+  "admin": {
+    "nav": {
+      "overview": "Tổng quan",
+      "data": "Dữ liệu",
+      "training": "Huấn luyện mô hình",
+      "monitoring": "Giám sát Live"
+    },
+    "filters": {
+      "today": "Hôm nay",
+      "week": "Tuần này",
+      "month": "Tháng này",
+      "quarter": "Quý này",
+      "year": "Năm nay",
+      "custom": "Tùy chọn",
+      "all_countries": "Tất cả quốc gia",
+      "from_date": "Từ ngày",
+      "to_date": "Đến ngày"
+    },
+    "overview": {
+      "title": "Hệ thống Tổng quan",
+      "stats": {
+        "total": "Tổng Request",
+        "allow": "Hợp lệ",
+        "otp": "Yêu cầu OTP",
+        "block": "Bị chặn",
+        "failed": "Thất bại"
+      },
+      "charts": {
+        "traffic": "Lưu lượng Real-time",
+        "decision": "Phân loại Quyết định",
+        "trend": "Xu hướng tấn công",
+        "countries": "Top Quốc gia (Login & Attack)",
+        "x_axis": "Thời gian",
+        "y_axis": "Số lượt",
+        "allow": "Cho qua (Allow)",
+        "otp": "Yêu cầu OTP",
+        "block": "Chặn (Block)",
+        "valid_login": "Đăng nhập hợp lệ",
+        "attack": "Tấn công / Bị chặn",
+        "quarter": "Quý",
+        "month": "Tháng"
+      }
+    },
+    "training": {
+      "title": "Huấn luyện AI",
+      "desc": "Upload dữ liệu và huấn luyện mô hình phát hiện bất thường.",
+      "model": "Model hiện tại",
+      "f1_score": "F1-Score",
+      "dataset": "Dataset",
+      "last_train": "Lần train cuối",
+      "upload_title": "Upload dữ liệu huấn luyện",
+      "upload_note": "Chỉ nhận file CSV",
+      "drop_text": "Kéo thả file vào đây hoặc",
+      "choose_file": "chọn file",
+      "start_train": "Bắt đầu Huấn luyện",
+      "training": "Đang huấn luyện...",
+      "training_wait": "Đang chạy... Vui lòng chờ kết quả từ Terminal Python.",
+      "training_done": "Huấn luyện hoàn tất!",
+      "chart_title": "So sánh F1-Score các Mô hình",
+      "history": "Lịch sử huấn luyện",
+      "table": {
+        "time": "Thời gian",
+        "model": "Mô hình",
+        "dataset": "Tập dữ liệu",
+        "f1": "F1-Score",
+        "acc": "Độ chính xác",
+        "samples": "Số mẫu"
+      }
+    },
+    "monitoring": {
+      "title": "Giám sát Live",
+      "desc": "Theo dõi sự kiện đăng nhập theo thời gian thực.",
+      "connected": "Đã kết nối",
+      "connecting": "Đang kết nối...",
+      "disconnected": "Mất kết nối",
+      "pause": "Tạm dừng",
+      "resume": "Tiếp tục",
+      "events_per_min": "Sự kiện / 1 phút",
+      "blocked_ips": "IP đang bị chặn",
+      "total_events": "Tổng sự kiện",
+      "recent": "Sự kiện gần đây",
+      "blocked": "IP đang bị chặn",
+      "search": "Tìm IP hoặc Username...",
+      "search_blocked": "Tìm IP bị chặn...",
+      "events_count": "sự kiện",
+      "no_events": "Chưa có sự kiện nào.",
+      "no_blocked_ips": "Chưa có IP nào bị chặn.",
+      "penalty": "Mức phạt",
+      "table": {
+        "time": "Thời gian",
+        "username": "Tên đăng nhập",
+        "ip": "Địa chỉ IP",
+        "country": "Quốc gia",
+        "risk": "Rủi ro",
+        "decision": "Quyết định",
+        "action": "Hành động",
+        "block_btn": "Chặn",
+        "unblock_btn": "Bỏ chặn"
+      }
+    }
+  }
+}

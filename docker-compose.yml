@@ -1,0 +1,24 @@
+﻿version: '3.8'
+
+services:
+  postgres-db:
+    image: postgres:15-alpine
+    container_name: capyvocab_db
+    restart: always
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: Capyvocab_Secure_Pass_2026!
+      POSTGRES_DB: capyvocab_security
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - capyvocab_network
+
+volumes:
+  postgres_data:
+
+networks:
+  capyvocab_network:
+    driver: bridge

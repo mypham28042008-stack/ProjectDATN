@@ -1,0 +1,115 @@
+{
+  "login": {
+    "title": "Sign In",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign In",
+    "loading": "Processing...",
+    "success": "Login successful.",
+    "otp": "OTP verification required.",
+    "error": "Invalid username or password.",
+    "disconnect": "Server disconnected."
+  },
+  "admin": {
+    "nav": {
+      "overview": "Overview",
+      "data": "Data",
+      "training": "AI Training",
+      "monitoring": "Live Monitoring"
+    },
+    "filters": {
+      "today": "Today",
+      "week": "This Week",
+      "month": "This Month",
+      "quarter": "This Quarter",
+      "year": "This Year",
+      "custom": "Custom",
+      "all_countries": "All Countries",
+      "from_date": "From Date",
+      "to_date": "To Date"
+    },
+    "overview": {
+      "title": "System Overview",
+      "desc": "",
+      "stats": {
+        "total": "Total Requests",
+        "allow": "Allowed",
+        "otp": "OTP Required",
+        "block": "Blocked",
+        "failed": "Failed"
+      },
+      "charts": {
+        "traffic": "Real-time Traffic",
+        "decision": "Decision Classification",
+        "trend": "Attack Trends",
+        "countries": "Top Countries (Login & Attack)",
+        "x_axis": "Time",
+        "y_axis": "Count",
+        "allow": "Allow",
+        "otp": "OTP Required",
+        "block": "Block",
+        "valid_login": "Valid Login",
+        "attack": "Attack / Blocked",
+        "quarter": "Q",
+        "month": "Month"
+      }
+    },
+    "training": {
+      "title": "AI Training",
+      "desc": "Upload data and train anomaly detection models.",
+      "model": "Current Model",
+      "f1_score": "F1-Score",
+      "dataset": "Dataset",
+      "last_train": "Last Trained",
+      "upload_title": "Upload Training Data",
+      "upload_note": "CSV files only",
+      "drop_text": "Drag and drop file here or",
+      "choose_file": "choose file",
+      "start_train": "Start Training",
+      "training": "Training...",
+      "training_wait": "Running... Please check Python Terminal for results.",
+      "training_done": "Training completed!",
+      "chart_title": "F1-Score Model Comparison",
+      "history": "Training History",
+      "table": {
+  "time": "Time",
+  "model": "Model",
+  "dataset": "Dataset",
+  "f1": "F1-Score",
+  "acc": "Accuracy",
+  "samples": "Samples"
+}
+    },
+    "monitoring": {
+      "title": "Live Monitoring",
+      "desc": "Track login events in real-time.",
+      "connected": "Connected",
+      "connecting": "Connecting...",
+      "disconnected": "Disconnected",
+      "pause": "Pause",
+      "resume": "Resume",
+      "events_per_min": "Events / min",
+      "blocked_ips": "Blocked IPs",
+      "total_events": "Total Events",
+      "recent": "Recent Events",
+      "blocked": "Blocked IPs",
+      "search": "Search IP or Username...",
+      "search_blocked": "Search blocked IPs...",
+      "events_count": "events",
+      "no_events": "No events yet.",
+      "no_blocked_ips": "No blocked IPs.",
+      "penalty": "Penalty",
+      "table": {
+        "time": "Time",
+        "username": "Username",
+        "ip": "IP Address",
+        "country": "Country",
+        "risk": "Risk",
+        "decision": "Decision",
+        "action": "Action",
+        "block_btn": "Block",
+        "unblock_btn": "Unblock"
+      }
+    }
+  }
+}

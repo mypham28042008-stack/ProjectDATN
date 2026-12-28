@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --base-font-size: 16px;
+  --bg-page: #f3f4f6;
+  --bg-card: #ffffff;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --danger: #ef4444;
+  --success: #10b981;
+  --warning: #f59e0b;
+}
+
+body.dark-mode {
+  --bg-page: #111827;
+  --bg-card: #1f2937;
+  --text-main: #f9fafb;
+  --text-muted: #9ca3af;
+  --border-color: #374151;
+  --primary: #6366f1;
+  --primary-hover: #818cf8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; width: 100%; }
+
+body { 
+  font-family: 'Be Vietnam Pro', sans-serif; 
+  font-size: var(--base-font-size) !important;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Layout cho trang Login (Header nằm trên) */
+.login-layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+.login-layout-wrapper > :last-child {
+  flex: 1;
+  overflow: hidden; 
+}
+
+/* Header toàn cục (dùng cho trang Login) */
+.global-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0 24px; height: 64px;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  z-index: 50;
+}
+.logo-area { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.25rem; color: var(--primary); }
+.controls-area { display: flex; align-items: center; gap: 12px; }
+.control-btn {
+  display: flex; align-items: center; justify-content: center;
+  background-color: transparent; border: 1px solid var(--border-color); 
+  color: var(--text-main); padding: 6px 12px; border-radius: 8px; 
+  cursor: pointer; font-size: 0.9rem; font-weight: 500;
+  transition: all 0.2s ease;
+}
+.control-btn:hover { background-color: var(--bg-page); border-color: var(--text-muted); }
+
+/* Các nút nổi trên Mobile (trang Login) */
+.mobile-controls { display: none; }
+@media (max-width: 768px) {
+  .global-header { display: none; }
+  .mobile-controls {
+    display: flex; position: absolute; bottom: 20px; left: 50%;
+    transform: translateX(-50%); gap: 12px; z-index: 100;
+    background: var(--bg-card); padding: 8px 16px; border-radius: 30px;
+    border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+  }
+  .mobile-controls button {
+    background: transparent; border: none; color: var(--text-main);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; cursor: pointer; font-weight: bold;
+  }
+}
+
+/* Tùy chỉnh giao diện lịch */
+.react-datepicker {
+  font-family: 'Be Vietnam Pro', sans-serif !important;
+  border-radius: 12px !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+}
+
+.react-datepicker__header {
+  background-color: var(--bg-page) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+  border-top-left-radius: 12px !important;
+  border-top-right-radius: 12px !important;
+  padding-top: 12px !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header {
+  color: var(--text-main) !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+}
+
+.react-datepicker__day-name,
+.react-datepicker__day,
+.react-datepicker__time-name {
+  color: var(--text-main) !important;
+  width: 2.2rem !important;
+  line-height: 2.2rem !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: var(--primary) !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--in-selecting-range,
+.react-datepicker__day--in-range {
+  background-color: var(--primary) !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+
+/* Style cho Dropdown chọn Tháng/Năm */
+.react-datepicker__month-dropdown-container,
+.react-datepicker__year-dropdown-container {
+  margin: 0 4px;
+}
+
+.react-datepicker__month-select,
+.react-datepicker__year-select {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Ẩn viền mũi tên mặc định của select cho đẹp */
+.react-datepicker__month-select:focus,
+.react-datepicker__year-select:focus {
+  border-color: var(--primary);
+}
+
+/* Thu nhỏ kích thước cuốn lịch */
+.react-datepicker {
+  font-size: 0.8rem !important; /* Giảm cỡ chữ */
+  transform: scale(0.85);       /* Thu nhỏ toàn bộ cuốn lịch xuống 85% */
+  transform-origin: top left;   /* Thu nhỏ từ góc trên bên trái */
+}
+
+.react-datepicker__day-name,
+.react-datepicker__day,
+.react-datepicker__time-name {
+  width: 1.8rem !important;     /* Thu hẹp ô ngày */
+  line-height: 1.8rem !important;
+  margin: 0.1rem !important;
+}
+
+.react-datepicker__current-month {
+  font-size: 0.9rem !important; /* Thu nhỏ tiêu đề tháng */
+}
+
+.react-datepicker__month-select,
+.react-datepicker__year-select {
+  font-size: 0.8rem !important; /* Thu nhỏ ô chọn tháng/năm */
+  padding: 2px 4px !important;
+}

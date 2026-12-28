@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --base-font-size: 16px;
+  --bg-page: #f3f4f6;
+  --bg-card: #ffffff;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --danger: #ef4444;
+  --success: #10b981;
+  --warning: #f59e0b;
+}
+
+body.dark-mode {
+  --bg-page: #111827;
+  --bg-card: #1f2937;
+  --text-main: #f9fafb;
+  --text-muted: #9ca3af;
+  --border-color: #374151;
+  --primary: #6366f1;
+  --primary-hover: #818cf8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; width: 100%; }
+
+body { 
+  font-family: 'Be Vietnam Pro', sans-serif; 
+  font-size: var(--base-font-size) !important;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Layout cho trang Login/Register (Header nằm trên) */
+.login-layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+.login-layout-wrapper > :last-child {
+  flex: 1;
+  overflow: hidden; 
+}
+
+/* --- HEADER CHO TRANG DEMO --- */
+.global-header {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0 24px; 
+  height: 64px;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  z-index: 50;
+}
+
+.logo-area { 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  font-weight: 700; 
+  font-size: 1.25rem; 
+  color: var(--primary); 
+}
+
+.controls-area { 
+  display: flex; 
+  align-items: center; 
+  gap: 12px; 
+}
+
+.control-btn {
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  background-color: transparent; 
+  border: 1px solid var(--border-color); 
+  color: var(--text-main); 
+  padding: 6px 12px; 
+  border-radius: 8px; 
+  cursor: pointer; 
+  font-size: 0.9rem; 
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.control-btn:hover { 
+  background-color: var(--bg-page); 
+  border-color: var(--text-muted);
+}
+
+/* Ẩn Header to trên mobile và hiện nút nổi */
+@media (max-width: 768px) {
+  .global-header { 
+    display: none; 
+  }
+}
+
+/* --- TOAST NOTIFICATION (Dùng chung) --- */
+.toast-notification {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  animation: slideDownFade 0.3s ease-out;
+  min-width: 300px;
+  max-width: 500px;
+  backdrop-filter: blur(10px);
+}
+
+.toast-notification.success {
+  background: rgba(16, 185, 129, 0.95);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.toast-notification.error {
+  background: rgba(239, 68, 68, 0.95);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.toast-icon { display: flex; align-items: center; }
+.toast-message { flex: 1; font-weight: 600; font-size: 0.95rem; }
+.toast-close {
+  background: none; border: none; color: white;
+  cursor: pointer; opacity: 0.7; transition: opacity 0.2s;
+  display: flex; align-items: center; padding: 4px;
+}
+.toast-close:hover { opacity: 1; }
+
+@keyframes slideDownFade {
+  from { opacity: 0; transform: translate(-50%, -20px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}

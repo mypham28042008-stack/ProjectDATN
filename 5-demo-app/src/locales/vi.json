@@ -1,0 +1,20 @@
+{
+  "login": {
+    "title": "Đăng nhập",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "submit": "Đăng nhập",
+    "loading": "Đang xử lý...",
+    "success": "Đăng nhập thành công.",
+    "otp": "Yêu cầu xác thực OTP.",
+    "error": "Sai tài khoản hoặc mật khẩu.",
+    "disconnect": "Mất kết nối Server."
+  },
+  "admin": {
+    "overview": "Tổng quan",
+    "data": "Dữ liệu",
+    "training": "Huấn luyện AI",
+    "monitoring": "Giám sát Live",
+    "logout": "Đăng xuất"
+  }
+}

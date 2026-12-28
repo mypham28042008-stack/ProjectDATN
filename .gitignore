@@ -1,0 +1,17 @@
+﻿# Node.js
+node_modules/
+dist/
+build/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# File môi trường chứa API key / mật khẩu
+.env
+*.env
+
+# Dữ liệu quá nặng (>100MB)
+3-ml-service/data/*.csv

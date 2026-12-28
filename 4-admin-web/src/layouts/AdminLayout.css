@@ -1,0 +1,86 @@
+* { box-sizing: border-box; }
+
+.admin-layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  position: relative; 
+}
+
+/* ========================================= */
+/* GIAO DIỆN CHÍNH */
+/* ========================================= */
+.admin-topbar {
+  height: 64px;
+  min-height: 64px;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  z-index: 30;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.02);
+  position: relative; 
+}
+
+.topbar-left { display: flex; align-items: center; gap: 40px; }
+.logo-area { 
+  display: flex; align-items: center; gap: 8px; 
+  color: var(--surf-navy); 
+  font-weight: 800; 
+  font-size: 1.15rem; 
+  letter-spacing: -0.3px;
+  background-color: var(--surf-navy-bg);
+  padding: 6px 12px;
+  border-radius: 0;
+}
+.logo-area .logo-icon { color: var(--surf-navy); }
+
+.topbar-nav { display: flex; gap: 24px; align-items: center; }
+.nav-link {
+  display: flex; align-items: center; gap: 6px; padding: 8px 0;
+  text-decoration: none; color: var(--text-muted); font-weight: 500; font-size: 0.85rem;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+.nav-link:hover { color: var(--text-main); }
+.nav-link.active { 
+  color: var(--text-main); 
+  border-bottom: 2px solid var(--text-main); 
+}
+
+.topbar-right { display: flex; align-items: center; gap: 12px; }
+.admin-control-btn {
+  display: flex; align-items: center; justify-content: center; gap: 6px; height: 32px; padding: 0 12px;
+  background-color: var(--surf-panel); border: 1px solid var(--border-color); border-radius: 0;
+  color: var(--text-main); font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.2s;
+}
+.admin-control-btn:hover { background-color: var(--border-color); }
+
+.admin-font-controls { display: flex; gap: 2px; }
+
+.user-profile { 
+  display: flex; align-items: center; gap: 8px; cursor: pointer; 
+  margin-left: 12px; padding: 4px 12px 4px 4px; 
+  background-color: var(--surf-navy);
+  color: white;
+  border-radius: 0;
+}
+.user-profile:hover { opacity: 0.85; }
+.avatar { width: 24px; height: 24px; border-radius: 0; background: rgba(255,255,255,0.2); color: white; display: flex; align-items: center; justify-content: center; }
+.username { font-weight: 600; font-size: 0.85rem; color: white; }
+
+.admin-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background-color: transparent; 
+  position: relative;
+  z-index: 10; 
+}

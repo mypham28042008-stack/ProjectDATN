@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+
+:root {
+  --base-font-size: 15px;
+  
+  /* Bảng màu: Đầy đặn - Tương phản cao - Dịu mắt */
+  --surf-bg: #F2EFEA;         /* Nền tổng thể (xám ấm) */
+  --surf-card: #FFFFFF;       /* Nền khối */
+  --surf-panel: #F8F6F2;      /* Nền vùng phụ (header/lọc) */
+  --surf-text: #202226;       /* Chữ chính (xám đen) */
+  --surf-text-muted: #6A6D74; /* Chữ phụ (xám nhạt) */
+  --surf-border: #D9D2C5;     /* Viền chính (xám ấm đậm hơn) */
+  --surf-border-light: #EBE6DE;/* Viền phụ (xám nhạt) */
+  --surf-accent: #B3382C;     /* Đỏ gạch (cảnh báo) */
+  --surf-accent-bg: #FCF3F2;  /* Nền nhạt của đỏ gạch */
+  --surf-navy: #1F2A44;       /* Xanh navy đậm (điểm nhấn mạnh) */
+  --surf-navy-bg: #EDF0F5;    /* Nền nhạt của navy */
+  --surf-success: #27804A;
+  --surf-success-bg: #EFF7F2;
+  --surf-warning: #C25E00;
+  --surf-warning-bg: #FFF7EE;
+
+  /* Ánh xạ biến cũ */
+  --bg-page: var(--surf-bg);
+  --bg-card: var(--surf-card);
+  --text-main: var(--surf-text);
+  --text-muted: var(--surf-text-muted);
+  --border-color: var(--surf-border);
+  --primary: var(--surf-navy);
+  --primary-hover: #141D33;
+  --danger: var(--surf-accent);
+  --success: var(--surf-success);
+  --warning: var(--surf-warning);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; width: 100%; }
+
+body { 
+  font-family: 'Be Vietnam Pro', sans-serif; 
+  font-size: var(--base-font-size) !important;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #C7C0B5; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #A39C8F; }
+
+.react-datepicker {
+  font-family: 'Be Vietnam Pro', sans-serif !important;
+  border-radius: 0 !important;
+  border: 1px solid var(--border-color) !important;
+  background-color: var(--bg-card) !important;
+  padding: 8px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06) !important;
+}
+.react-datepicker__header {
+  background-color: var(--surf-panel) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+.react-datepicker__current-month {
+  font-weight: 700 !important;
+  color: var(--text-main) !important;
+  font-size: 0.95rem !important;
+}
+.react-datepicker__day-name {
+  color: var(--text-muted) !important;
+  font-weight: 500 !important;
+}
+.react-datepicker__day {
+  color: var(--text-main) !important;
+  border-radius: 0 !important;
+}
+.react-datepicker__day:hover {
+  background-color: var(--surf-panel) !important;
+  color: var(--text-main) !important;
+}
+.react-datepicker__day--selected {
+  background-color: var(--text-main) !important;
+  color: var(--bg-card) !important;
+}
