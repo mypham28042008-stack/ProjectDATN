@@ -1,0 +1,79 @@
+{
+  "run_id": "97fef5c9",
+  "dataset_name": "rba-dataset.csv",
+  "num_samples": 300000,
+  "selected_model": "LightGBM",
+  "selection_reason": "manual (--select-model=LightGBM)",
+  "results": [
+    {
+      "model_name": "Static Rules (Baseline)",
+      "threshold": 0.1,
+      "precision_score": 0.1113,
+      "recall_score": 0.5562,
+      "f1_score": 0.1855,
+      "accuracy": 0.5821,
+      "pr_auc": 0.1005,
+      "roc_auc": 0.5677,
+      "fn_rate": 0.4438,
+      "fp_rate": 0.4155,
+      "train_time_seconds": 0.006,
+      "is_selected": false
+    },
+    {
+      "model_name": "LightGBM",
+      "threshold": 0.7019,
+      "precision_score": 0.3636,
+      "recall_score": 0.7899,
+      "f1_score": 0.498,
+      "accuracy": 0.8637,
+      "pr_auc": 0.4954,
+      "roc_auc": 0.8989,
+      "fn_rate": 0.2101,
+      "fp_rate": 0.1294,
+      "train_time_seconds": 2.534,
+      "is_selected": true
+    },
+    {
+      "model_name": "XGBoost",
+      "threshold": 0.7064,
+      "precision_score": 0.3617,
+      "recall_score": 0.7894,
+      "f1_score": 0.4961,
+      "accuracy": 0.8628,
+      "pr_auc": 0.4971,
+      "roc_auc": 0.8982,
+      "fn_rate": 0.2106,
+      "fp_rate": 0.1304,
+      "train_time_seconds": 3.486,
+      "is_selected": false
+    },
+    {
+      "model_name": "Logistic Regression",
+      "threshold": 0.6224,
+      "precision_score": 0.2792,
+      "recall_score": 0.7336,
+      "f1_score": 0.4045,
+      "accuracy": 0.8151,
+      "pr_auc": 0.2664,
+      "roc_auc": 0.826,
+      "fn_rate": 0.2664,
+      "fp_rate": 0.1772,
+      "train_time_seconds": 0.178,
+      "is_selected": false
+    },
+    {
+      "model_name": "KNN",
+      "threshold": 0.2857,
+      "precision_score": 0.2921,
+      "recall_score": 0.5708,
+      "f1_score": 0.3864,
+      "accuracy": 0.8449,
+      "pr_auc": 0.2814,
+      "roc_auc": 0.7789,
+      "fn_rate": 0.4292,
+      "fp_rate": 0.1295,
+      "train_time_seconds": 2.756,
+      "is_selected": false
+    }
+  ]
+}

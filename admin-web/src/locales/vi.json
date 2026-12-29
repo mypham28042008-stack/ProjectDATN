@@ -1,0 +1,86 @@
+{
+  "login": {
+    "title": "Đăng nhập quản trị",
+    "subtitle": "Hệ thống xác thực thích ứng",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "submit": "Đăng nhập",
+    "loading": "Đang xác thực...",
+    "otp_title": "Xác thực OTP",
+    "otp_desc": "Nhập mã xác minh 6 chữ số",
+    "otp_submit": "Xác nhận",
+    "resend_otp": "Gửi lại mã",
+    "back": "Quay lại",
+    "disconnect": "Không kết nối được máy chủ API."
+  },
+  "admin": {
+    "brand": "Administrator",
+    "nav": {
+      "overview": "Tổng quan",
+      "data": "Dữ liệu & Mã hóa",
+      "training": "Mô hình ML",
+      "monitoring": "Giám sát",
+      "settings": "Cấu hình",
+      "logout": "Đăng xuất"
+    },
+    "filters": {
+      "today": "Hôm nay",
+      "week": "Tuần này",
+      "month": "Tháng này",
+      "quarter": "Quý này",
+      "year": "Năm nay",
+      "custom": "Tùy chọn",
+      "all_countries": "Tất cả quốc gia",
+      "from_date": "Từ ngày",
+      "to_date": "Đến ngày"
+    },
+    "overview": {
+      "title": "Tổng quan hệ thống",
+      "stats": {
+        "total": "Tổng lượt thử",
+        "allow": "Cho phép",
+        "otp": "Yêu cầu OTP",
+        "block": "Đã chặn",
+        "failed": "Sai mật khẩu"
+      },
+      "charts": {
+        "traffic": "Lưu lượng theo thời gian",
+        "decision": "Phân bố quyết định",
+        "trend": "Xu hướng OTP & Chặn",
+        "countries": "Top quốc gia",
+        "allow": "Allow",
+        "otp": "OTP",
+        "block": "Block",
+        "valid_login": "Hợp lệ",
+        "attack": "Bị chặn"
+      }
+    },
+    "monitoring": {
+      "title": "Giám sát trực tiếp",
+      "connected": "Trực tuyến",
+      "disconnected": "Mất kết nối",
+      "pause": "Tạm dừng",
+      "resume": "Tiếp tục",
+      "events_per_min": "Sự kiện / phút",
+      "blocked_ips": "IP đang chặn",
+      "total_events": "Tổng sự kiện",
+      "recent": "Sự kiện gần đây",
+      "blocked": "IP bị chặn",
+      "search": "Tìm tài khoản hoặc IP...",
+      "search_blocked": "Lọc IP...",
+      "no_events": "Chưa có dữ liệu.",
+      "no_blocked_ips": "Danh sách trống.",
+      "table": {
+        "time": "Thời gian",
+        "username": "Tài khoản",
+        "ip": "Địa chỉ IP",
+        "country": "Quốc gia",
+        "risk": "Rủi ro",
+        "decision": "Quyết định",
+        "action": "Thao tác",
+        "block_btn": "Chặn",
+        "unblock_btn": "Bỏ chặn"
+      }
+    }
+  }
+}

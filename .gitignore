@@ -1,0 +1,16 @@
+﻿node_modules/
+dist/
+build/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.env
+!.env.example
+*.pem
+*.key
+*.csv
+ml-service/data/
+ml-service/models/*.pkl
+*.log

@@ -1,0 +1,86 @@
+{
+  "login": {
+    "title": "Admin Sign In",
+    "subtitle": "Adaptive authentication console",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign In",
+    "loading": "Verifying...",
+    "otp_title": "OTP Verification",
+    "otp_desc": "Enter the 6-digit code",
+    "otp_submit": "Verify",
+    "resend_otp": "Resend code",
+    "back": "Back",
+    "disconnect": "Cannot reach API server."
+  },
+  "admin": {
+    "brand": "Administrator",
+    "nav": {
+      "overview": "Overview",
+      "data": "Data & Crypto",
+      "training": "ML Models",
+      "monitoring": "Monitoring",
+      "settings": "Settings",
+      "logout": "Sign out"
+    },
+    "filters": {
+      "today": "Today",
+      "week": "This week",
+      "month": "This month",
+      "quarter": "This quarter",
+      "year": "This year",
+      "custom": "Custom",
+      "all_countries": "All countries",
+      "from_date": "From",
+      "to_date": "To"
+    },
+    "overview": {
+      "title": "System Overview",
+      "stats": {
+        "total": "Total attempts",
+        "allow": "Allowed",
+        "otp": "OTP required",
+        "block": "Blocked",
+        "failed": "Failed"
+      },
+      "charts": {
+        "traffic": "Traffic over time",
+        "decision": "Decision distribution",
+        "trend": "OTP & Block trend",
+        "countries": "Top countries",
+        "allow": "Allow",
+        "otp": "OTP",
+        "block": "Block",
+        "valid_login": "Valid",
+        "attack": "Blocked"
+      }
+    },
+    "monitoring": {
+      "title": "Live Monitoring",
+      "connected": "Online",
+      "disconnected": "Offline",
+      "pause": "Pause",
+      "resume": "Resume",
+      "events_per_min": "Events / min",
+      "blocked_ips": "Blocked IPs",
+      "total_events": "Total events",
+      "recent": "Recent events",
+      "blocked": "Blocked IPs",
+      "search": "Search user or IP...",
+      "search_blocked": "Filter IP...",
+      "no_events": "No data.",
+      "no_blocked_ips": "Empty.",
+      "table": {
+        "time": "Time",
+        "username": "Username",
+        "ip": "IP Address",
+        "country": "Country",
+        "risk": "Risk",
+        "decision": "Decision",
+        "action": "Action",
+        "block_btn": "Block",
+        "unblock_btn": "Unblock"
+      }
+    }
+  }
+}

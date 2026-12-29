@@ -1,0 +1,69 @@
+services:
+  postgres-db:
+    image: postgres:15-alpine
+    container_name: adaptive_auth_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER:-auth_admin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-ChangeMe_StrongDbPassword_2026!}
+      POSTGRES_DB: ${DB_NAME:-adaptive_auth}
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./api-server/database/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-auth_admin} -d ${DB_NAME:-adaptive_auth}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  ml-service:
+    build: ./ml-service
+    container_name: adaptive_auth_ml
+    restart: unless-stopped
+    environment:
+      ML_API_KEY: ${ML_API_KEY:-change_me_ml_key}
+      LOW_RISK_THRESHOLD: ${LOW_RISK_THRESHOLD:-35}
+      HIGH_RISK_THRESHOLD: ${HIGH_RISK_THRESHOLD:-75}
+      CSV_PATH: /data/rba-dataset.csv
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./ml-service/models:/app/models
+
+  api-server:
+    build: ./api-server
+    container_name: adaptive_auth_api
+    restart: unless-stopped
+    depends_on:
+      postgres-db:
+        condition: service_healthy
+      ml-service:
+        condition: service_started
+    env_file:
+      - ./api-server/.env
+    environment:
+      DB_HOST: postgres-db
+      DB_PORT: 5432
+      ML_SERVICE_URL: http://ml-service:8000
+      HOST: 0.0.0.0
+      PORT: 3000
+    ports:
+      - "3000:3000"
+
+  admin-web:
+    build:
+      context: ./admin-web
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:3000/api}
+        VITE_API_KEY: ${VITE_ADMIN_API_KEY:-demo_tenant_key_a_2026}
+    container_name: adaptive_auth_admin
+    restart: unless-stopped
+    depends_on:
+      - api-server
+    ports:
+      - "5173:80"
+
+volumes:
+  postgres_data:

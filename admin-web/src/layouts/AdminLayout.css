@@ -1,0 +1,117 @@
+.admin-shell {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surf-bg);
+}
+
+.admin-topbar {
+  height: 52px;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 16px;
+  background: var(--surf-card);
+  border-bottom: 1px solid var(--surf-border);
+  flex-shrink: 0;
+  z-index: 40;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-width: 0;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 10px;
+  background: var(--surf-navy-bg);
+  color: var(--surf-navy);
+  font-weight: 800;
+  font-size: 0.9rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.topbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  overflow-x: auto;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 15px 0 13px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--surf-text-muted);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.nav-link:hover { color: var(--surf-text); }
+.nav-link.active {
+  color: var(--surf-navy);
+  font-weight: 700;
+  border-bottom-color: var(--surf-navy);
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.admin-font-controls {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: 0;
+  border: 1px solid var(--surf-border);
+  background: var(--surf-panel);
+  color: var(--surf-text);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.icon-btn:hover {
+  border-color: var(--surf-navy);
+  background: var(--surf-navy-bg);
+}
+
+.admin-main {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+@media (max-width: 1100px) {
+  .admin-shell { height: auto; min-height: 100vh; overflow: visible; }
+  .admin-main { overflow: visible; }
+  .admin-topbar { flex-wrap: wrap; height: auto; padding: 8px 12px; }
+  .nav-link { padding: 8px 0; }
+}
